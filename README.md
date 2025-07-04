@@ -234,10 +234,6 @@ addListener(eventName: 'downloadProgress', listenerFunc: (progress: FileDownload
 
 #### PluginListenerHandle
 
-| Prop         | Type                                      |
-| ------------ | ----------------------------------------- |
-| **`remove`** | <code>() =&gt; Promise&lt;void&gt;</code> |
-
 
 #### FileDownloadProgress
 
