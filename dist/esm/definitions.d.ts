@@ -21,7 +21,7 @@ export interface FileDownloadPlugin {
      * open app setting, only for android
      */
     openSetting(): Promise<void>;
-    addListener(eventName: 'downloadProgress', listenerFunc: (progress: FileDownloadProgress) => void): Promise<PluginListenerHandle> & PluginListenerHandle;
+    addListener(eventName: 'downloadProgress', listenerFunc: (progress: FileDownloadProgress) => void): Promise<PluginListenerHandle>;
 }
 export interface PermissionStatus {
     /**
@@ -38,7 +38,7 @@ export interface CancelStatus {
 /**
  * download destination , on android default is "DOWNLOAD", on ios default is "DOCUMENT"
  */
-export declare type Destination = "DOCUMENT" | "EXTERNAL" | "EXTERNAL_STORAGE" | "DATA" | "CACHE" | "LIBRARY";
+export type Destination = "DOCUMENT" | "EXTERNAL" | "EXTERNAL_STORAGE" | "DATA" | "CACHE" | "LIBRARY";
 export interface FileDownloadOptions {
     url: string;
     fileName: string;

@@ -82,7 +82,7 @@
       },
       {
         "name": "addListener",
-        "signature": "(eventName: 'downloadProgress', listenerFunc: (progress: FileDownloadProgress) => void) => Promise<PluginListenerHandle> & PluginListenerHandle",
+        "signature": "(eventName: 'downloadProgress', listenerFunc: (progress: FileDownloadProgress) => void) => Promise<PluginListenerHandle>",
         "parameters": [
           {
             "name": "eventName",
@@ -95,14 +95,14 @@
             "type": "(progress: FileDownloadProgress) => void"
           }
         ],
-        "returns": "Promise<PluginListenerHandle> & PluginListenerHandle",
+        "returns": "Promise<PluginListenerHandle>",
         "tags": [],
         "docs": "",
         "complexTypes": [
           "PluginListenerHandle",
           "FileDownloadProgress"
         ],
-        "slug": "addlistenerdownloadprogress"
+        "slug": "addlistenerdownloadprogress-"
       }
     ],
     "properties": []
@@ -243,7 +243,15 @@
       "docs": "",
       "tags": [],
       "methods": [],
-      "properties": []
+      "properties": [
+        {
+          "name": "remove",
+          "tags": [],
+          "docs": "",
+          "complexTypes": [],
+          "type": "() => Promise<void>"
+        }
+      ]
     },
     {
       "name": "FileDownloadProgress",
